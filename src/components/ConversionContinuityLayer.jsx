@@ -108,7 +108,7 @@ export default function ConversionContinuityLayer() {
               <h3>Não é manipulação</h3>
               <p>O produto não promete conquista garantida, controle de mulheres ou personagem de “macho alfa”.</p>
               <h3>É aplicação observável</h3>
-              <p>Você recebe dois materiais digitais, roteiro de 15 dias, acesso imediato e 7 dias de garantia por R$ 79,90.</p>
+              <p>Você recebe dois materiais digitais, roteiro de 15 dias, acesso imediato e 7 dias de garantia. Confira a condição vigente na oferta.</p>
               <button type="button" onClick={() => scrollTo('#oferta', `decision_bridge_${angle.code.toLowerCase()}`)}>Ver o protocolo completo</button>
             </aside>
           </div>
