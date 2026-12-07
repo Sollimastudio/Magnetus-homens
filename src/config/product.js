@@ -7,7 +7,7 @@ export const PRODUCT = Object.freeze({
   format: '2 materiais digitais em PDF',
   bonusName: 'Antídoto do Antivalor',
   guaranteeDays: 7,
-  checkoutUrl: 'https://pay.kiwify.com.br/TX2Ao2R',
+  checkoutUrl: 'https://pay.kiwify.com.br/us4E89B',
   price: 79.9,
   priceLabel: 'R$ 79,90',
   installmentLabel: '6x de R$ 13,32',
